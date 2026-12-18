@@ -100,6 +100,8 @@ Attendance is many-to-many (`M:N`): a user can attend many events, and an event 
 
 ## Viva Videos
 
+**Full Viva Folder:** [Watch All Viva Videos](https://drive.google.com/drive/folders/19Lj-sc4ig8Wx33AcQPj2hG3Z6XTxPePj?usp=sharing)
+
 - **Question 1 — Primary Keys:** [Watch Question 1](https://drive.google.com/file/d/13B0Xt16xap4EUt7nbs1wrZsPyBpwfUM-/view?usp=sharing)
 - **Question 2 — Foreign Keys:** [Watch Question 2](https://drive.google.com/file/d/1ldSZdveJk9xJGJuWZsLGjriJVLRlVc-u/view?usp=sharing)
 - **Question 3 — Filtering (WHERE vs HAVING):** [Watch Question 3](https://drive.google.com/file/d/1zyVu6MBcwaAPV5Tchqyahw8b5hPDOG7A/view?usp=sharing)
